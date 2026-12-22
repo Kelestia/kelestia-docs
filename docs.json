@@ -2,7 +2,9 @@
   "theme": "luma",
   "name": "Kelestia",
   "colors": {
-    "primary": "#0D9373"
+    "primary": "#0D9373",
+    "light": "#B36363",
+    "dark": "#BB0B0B"
   },
   "navigation": {
     "groups": [
@@ -25,5 +27,16 @@
   "favicon": {
     "light": "/images/logo2kelestia.png",
     "dark": "/images/logo2kelestia.png"
-  }
+  },
+  "background": {
+    "decoration": "gradient",
+    "color": {
+      "light": "#C7CA4C",
+      "dark": "#1B224A"
+    }
+  },
+  "appearance": {
+    "default": "system"
+  },
+  "version": 2
 }
