@@ -1,10 +1,11 @@
 {
-  "theme": "luma",
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "willow",
   "name": "Kelestia",
   "colors": {
-    "primary": "#5B3A9E",
-    "light": "#C4A6F8",
-    "dark": "#8464C2"
+    "primary": "#7A5A28",
+    "light": "#EACB9A",
+    "dark": "#8A6A32"
   },
   "navigation": {
     "groups": [
@@ -37,17 +38,24 @@
     "dark": "/images/logo2kelestia.png"
   },
   "fonts": {
-    "family": "Manrope"
+    "heading": {
+      "family": "Cinzel",
+      "weight": 600
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 400
+    }
   },
   "background": {
     "decoration": "gradient",
     "color": {
-      "light": "#F7F4FC",
+      "light": "#F4EFE4",
       "dark": "#060918"
     }
   },
   "appearance": {
-    "default": "system"
+    "default": "dark"
   },
   "version": 2,
   "navbar": {
