@@ -1,6 +1,6 @@
 {
   "theme": "mint",
-  "name": "Krithiv",
+  "name": "Kelestia",
   "colors": {
     "primary": "#0D9373"
   },
@@ -13,5 +13,6 @@
         ]
       }
     ]
-  }
+  },
+  "description": "A Universe of Its Own!"
 }
