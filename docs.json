@@ -13,14 +13,34 @@
         "group": "Start here",
         "pages": [
           "index",
-          "what-is-kelestia"
+          "what-is-kelestia",
+          "the-beginning",
+          "finding-your-way"
         ]
       },
       {
         "group": "Community",
         "pages": [
           "community",
-          "links"
+          "conduct",
+          "help"
+        ]
+      },
+      {
+        "group": "Contribute",
+        "pages": [
+          "contributing",
+          "repositories",
+          "reporting"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "faq",
+          "brand",
+          "links",
+          "privacy-and-terms"
         ]
       }
     ]
