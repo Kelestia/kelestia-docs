@@ -1,0 +1,292 @@
+:root {
+  --kelestia-night: #060918;
+  --kelestia-ink: #0a1020;
+  --kelestia-mist: #e8e5f4;
+  --kelestia-cream: #f4efe4;
+  --kelestia-gold: #eacb9a;
+  --kelestia-gold-deep: #7a5a28;
+  --kelestia-line: rgba(234, 203, 154, 0.42);
+}
+
+html.dark body,
+html.dark [data-layout-item="navbar"],
+html.dark [data-layout-item="footer"] {
+  background-color: var(--kelestia-night);
+}
+
+html:not(.dark) body {
+  background-color: var(--kelestia-cream);
+  color: var(--kelestia-night);
+}
+
+html.dark body {
+  color: var(--kelestia-mist);
+}
+
+html.dark a {
+  color: var(--kelestia-gold);
+}
+
+html:not(.dark) a {
+  color: var(--kelestia-gold-deep);
+}
+
+.kelestia-landing {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.kelestia-hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 5.5rem 1.5rem 4.5rem;
+  background-color: var(--kelestia-night);
+  background-image:
+    linear-gradient(90deg, rgba(6, 9, 24, 0.88) 0%, rgba(6, 9, 24, 0.55) 48%, rgba(6, 9, 24, 0.28) 100%),
+    url("/images/hero-universe.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--kelestia-cream);
+}
+
+.kelestia-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: min(42rem, 100%);
+}
+
+.kelestia-crest {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+}
+
+.kelestia-kicker {
+  margin: 0 0 1rem;
+  color: var(--kelestia-gold);
+  font-family: Manrope, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.kelestia-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-family: Cinzel, "Cormorant Garamond", serif;
+  font-size: clamp(2.6rem, 8vw, 5.4rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.05;
+}
+
+.kelestia-tagline {
+  margin: 1rem 0 0;
+  color: var(--kelestia-cream);
+  font-family: Cinzel, "Cormorant Garamond", serif;
+  font-size: clamp(1rem, 2.4vw, 1.45rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.kelestia-lead {
+  max-width: 28rem;
+  margin: 1.4rem 0 0;
+  color: var(--kelestia-mist);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.kelestia-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.kelestia-btn,
+.kelestia-btn:visited,
+html:not(.dark) .kelestia-hero .kelestia-btn,
+html:not(.dark) .kelestia-hero .kelestia-btn:visited,
+html.dark .kelestia-hero .kelestia-btn,
+html.dark .kelestia-hero .kelestia-btn:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.8rem;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid var(--kelestia-line);
+  background: rgba(6, 9, 24, 0.28);
+  color: #f4efe4;
+  font-family: Manrope, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.kelestia-btn:hover,
+.kelestia-btn:focus-visible,
+html:not(.dark) .kelestia-hero .kelestia-btn:hover,
+html:not(.dark) .kelestia-hero .kelestia-btn:focus-visible {
+  border-color: var(--kelestia-gold);
+  color: #ffffff;
+}
+
+.kelestia-btn-quiet,
+.kelestia-btn-quiet:visited {
+  background: transparent;
+}
+
+.kelestia-ways {
+  padding: 4.5rem 1.5rem 5rem;
+  background: var(--kelestia-night);
+  color: var(--kelestia-mist);
+}
+
+html:not(.dark) .kelestia-ways {
+  background: var(--kelestia-cream);
+  color: var(--kelestia-night);
+}
+
+.kelestia-ways-inner {
+  width: min(68rem, 100%);
+  margin: 0 auto;
+}
+
+.kelestia-ways h2 {
+  margin: 0 0 2rem;
+  font-family: Cinzel, "Cormorant Garamond", serif;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kelestia-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.kelestia-path,
+.kelestia-path:visited {
+  display: block;
+  padding: 1.4rem 1.3rem 1.5rem;
+  border: 1px solid rgba(232, 229, 244, 0.16);
+  background: rgba(10, 16, 32, 0.55);
+  color: inherit;
+  text-decoration: none;
+}
+
+html:not(.dark) .kelestia-path,
+html:not(.dark) .kelestia-path:visited {
+  border-color: rgba(6, 9, 24, 0.16);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.kelestia-path-kicker {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: var(--kelestia-gold);
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+html:not(.dark) .kelestia-path-kicker,
+html:not(.dark) .kelestia-ways .kelestia-kicker {
+  color: var(--kelestia-gold-deep);
+}
+
+.kelestia-path-title {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-family: Cinzel, "Cormorant Garamond", serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.kelestia-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+  margin-top: 2.4rem;
+}
+
+.kelestia-foot a,
+.kelestia-foot a:visited {
+  color: var(--kelestia-gold);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+html:not(.dark) .kelestia-foot a,
+html:not(.dark) .kelestia-foot a:visited {
+  color: var(--kelestia-gold-deep);
+}
+
+[data-layout-item="navbar"] img {
+  height: 2rem;
+  width: auto;
+}
+
+.kelestia-path p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.kelestia-stars {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/starlight-dust.jpg");
+  background-size: cover;
+  opacity: 0.22;
+  mix-blend-mode: screen;
+}
+
+@media (min-width: 768px) {
+  .kelestia-hero {
+    padding: 7rem 3.5rem 5.5rem;
+  }
+
+  .kelestia-ways {
+    padding: 5.5rem 3.5rem 6rem;
+  }
+
+  .kelestia-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1440px) {
+  .kelestia-hero {
+    min-height: 84vh;
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .kelestia-stars {
+    animation: kelestia-drift 28s linear infinite;
+  }
+}
+
+@keyframes kelestia-drift {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-2%, -1%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kelestia-stars {
+    animation: none;
+  }
+}
