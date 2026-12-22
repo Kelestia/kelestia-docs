@@ -30,12 +30,12 @@
     "library": "fontawesome"
   },
   "logo": {
-    "light": "/images/logo2kelestia.png",
-    "dark": "/images/logo2kelestia.png"
+    "light": "/images/crest-logo.png",
+    "dark": "/images/crest-logo.png"
   },
   "favicon": {
-    "light": "/images/logo2kelestia.png",
-    "dark": "/images/logo2kelestia.png"
+    "light": "/images/crest-favicon.png",
+    "dark": "/images/crest-favicon.png"
   },
   "fonts": {
     "heading": {

@@ -5,7 +5,10 @@
   --kelestia-cream: #f4efe4;
   --kelestia-gold: #eacb9a;
   --kelestia-gold-deep: #7a5a28;
+  --kelestia-violet: #b995f5;
+  --kelestia-violet-deep: #5b3f96;
   --kelestia-line: rgba(234, 203, 154, 0.42);
+  --kelestia-violet-line: rgba(185, 149, 245, 0.42);
 }
 
 html.dark body,
@@ -31,6 +34,46 @@ html:not(.dark) a {
   color: var(--kelestia-gold-deep);
 }
 
+html.dark body {
+  background-image:
+    linear-gradient(rgba(6, 9, 24, 0.88), rgba(6, 9, 24, 0.94)),
+    url("/images/starlight-dust.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+html:not(.dark) body {
+  background-image:
+    linear-gradient(rgba(244, 239, 228, 0.92), rgba(244, 239, 228, 0.96)),
+    url("/images/starlight-dust.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+body:has(.kelestia-landing) [data-layout-item="layout"],
+body:has(.kelestia-landing) [data-layout-item="content"],
+body:has(.kelestia-landing) [data-layout-item="article"] {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+body:has(.kelestia-landing) [data-layout-item="layout"] {
+  padding-left: 0;
+  padding-right: 0;
+  gap: 0;
+  column-gap: 0;
+}
+
+body:has(.kelestia-landing) [data-layout-item="content"] {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
 .kelestia-landing {
   width: 100%;
   overflow-x: hidden;
@@ -41,7 +84,8 @@ html:not(.dark) a {
   min-height: 78vh;
   display: flex;
   align-items: flex-end;
-  padding: 5.5rem 1.5rem 4.5rem;
+  width: 100%;
+  padding: 5.5rem 1.5rem 5.5rem;
   background-color: var(--kelestia-night);
   background-image:
     linear-gradient(90deg, rgba(6, 9, 24, 0.88) 0%, rgba(6, 9, 24, 0.55) 48%, rgba(6, 9, 24, 0.28) 100%),
@@ -51,10 +95,35 @@ html:not(.dark) a {
   color: var(--kelestia-cream);
 }
 
+.kelestia-hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 7.5rem;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(6, 9, 24, 0), var(--kelestia-night));
+}
+
+html:not(.dark) .kelestia-hero::after {
+  background: linear-gradient(to bottom, rgba(6, 9, 24, 0), var(--kelestia-cream));
+}
+
 .kelestia-hero-inner {
   position: relative;
   z-index: 1;
   width: min(42rem, 100%);
+}
+
+.kelestia-hero figure,
+.kelestia-hero [data-component-item="image"],
+.kelestia-hero [data-component-item="image-media"] {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
 }
 
 .kelestia-crest {
@@ -62,6 +131,7 @@ html:not(.dark) a {
   height: 4.5rem;
   object-fit: contain;
   margin-bottom: 1.5rem;
+  border-radius: 0;
 }
 
 .kelestia-kicker {
@@ -132,8 +202,16 @@ html.dark .kelestia-hero .kelestia-btn:visited {
 .kelestia-btn:focus-visible,
 html:not(.dark) .kelestia-hero .kelestia-btn:hover,
 html:not(.dark) .kelestia-hero .kelestia-btn:focus-visible {
-  border-color: var(--kelestia-gold);
+  border-color: var(--kelestia-violet);
   color: #ffffff;
+  box-shadow: 0 0 18px rgba(185, 149, 245, 0.28);
+}
+
+.kelestia-btn:focus-visible,
+.kelestia-path:focus-visible,
+.kelestia-foot a:focus-visible {
+  outline: 2px solid var(--kelestia-violet);
+  outline-offset: 3px;
 }
 
 .kelestia-btn-quiet,
@@ -142,6 +220,7 @@ html:not(.dark) .kelestia-hero .kelestia-btn:focus-visible {
 }
 
 .kelestia-ways {
+  position: relative;
   padding: 4.5rem 1.5rem 5rem;
   background: var(--kelestia-night);
   color: var(--kelestia-mist);
@@ -159,11 +238,16 @@ html:not(.dark) .kelestia-ways {
 
 .kelestia-ways h2 {
   margin: 0 0 2rem;
+  color: var(--kelestia-gold);
   font-family: Cinzel, "Cormorant Garamond", serif;
   font-size: clamp(1.5rem, 3vw, 2.2rem);
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+html:not(.dark) .kelestia-ways h2 {
+  color: var(--kelestia-gold-deep);
 }
 
 .kelestia-grid {
@@ -176,7 +260,7 @@ html:not(.dark) .kelestia-ways {
 .kelestia-path:visited {
   display: block;
   padding: 1.4rem 1.3rem 1.5rem;
-  border: 1px solid rgba(232, 229, 244, 0.16);
+  border: 1px solid var(--kelestia-violet-line);
   background: rgba(10, 16, 32, 0.55);
   color: inherit;
   text-decoration: none;
@@ -184,8 +268,20 @@ html:not(.dark) .kelestia-ways {
 
 html:not(.dark) .kelestia-path,
 html:not(.dark) .kelestia-path:visited {
-  border-color: rgba(6, 9, 24, 0.16);
+  border-color: rgba(91, 63, 150, 0.35);
   background: rgba(255, 255, 255, 0.45);
+}
+
+.kelestia-path:hover,
+.kelestia-path:focus-visible {
+  border-color: var(--kelestia-violet);
+  box-shadow: 0 0 22px rgba(185, 149, 245, 0.22);
+}
+
+html:not(.dark) .kelestia-path:hover,
+html:not(.dark) .kelestia-path:focus-visible {
+  border-color: var(--kelestia-violet-deep);
+  box-shadow: 0 0 18px rgba(91, 63, 150, 0.16);
 }
 
 .kelestia-path-kicker {
@@ -205,10 +301,25 @@ html:not(.dark) .kelestia-ways .kelestia-kicker {
 .kelestia-path-title {
   display: block;
   margin-bottom: 0.45rem;
+  color: var(--kelestia-gold);
   font-family: Cinzel, "Cormorant Garamond", serif;
   font-size: 1.15rem;
   font-weight: 600;
   letter-spacing: 0.06em;
+}
+
+html:not(.dark) .kelestia-path-title {
+  color: var(--kelestia-gold-deep);
+}
+
+.kelestia-path p {
+  margin: 0;
+  color: var(--kelestia-mist);
+  line-height: 1.65;
+}
+
+html:not(.dark) .kelestia-path p {
+  color: #1a1830;
 }
 
 .kelestia-foot {
@@ -232,14 +343,19 @@ html:not(.dark) .kelestia-foot a:visited {
   color: var(--kelestia-gold-deep);
 }
 
+.kelestia-foot a:hover,
+.kelestia-foot a:focus-visible {
+  color: var(--kelestia-violet);
+}
+
+html:not(.dark) .kelestia-foot a:hover,
+html:not(.dark) .kelestia-foot a:focus-visible {
+  color: var(--kelestia-violet-deep);
+}
+
 [data-layout-item="navbar"] img {
   height: 2rem;
   width: auto;
-}
-
-.kelestia-path p {
-  margin: 0;
-  line-height: 1.65;
 }
 
 .kelestia-stars {
@@ -254,7 +370,7 @@ html:not(.dark) .kelestia-foot a:visited {
 
 @media (min-width: 768px) {
   .kelestia-hero {
-    padding: 7rem 3.5rem 5.5rem;
+    padding: 7rem 3.5rem 6.5rem;
   }
 
   .kelestia-ways {
