@@ -2,21 +2,29 @@
   "theme": "luma",
   "name": "Kelestia",
   "colors": {
-    "primary": "#0D9373",
-    "light": "#B36363",
-    "dark": "#BB0B0B"
+    "primary": "#5B3A9E",
+    "light": "#C4A6F8",
+    "dark": "#8464C2"
   },
   "navigation": {
     "groups": [
       {
-        "group": "Home",
+        "group": "Start here",
         "pages": [
-          "index"
+          "index",
+          "what-is-kelestia"
+        ]
+      },
+      {
+        "group": "Community",
+        "pages": [
+          "community",
+          "links"
         ]
       }
     ]
   },
-  "description": "A Universe of Its Own!",
+  "description": "A Universe of Its Own.",
   "icons": {
     "library": "fontawesome"
   },
@@ -28,11 +36,14 @@
     "light": "/images/logo2kelestia.png",
     "dark": "/images/logo2kelestia.png"
   },
+  "fonts": {
+    "family": "Manrope"
+  },
   "background": {
     "decoration": "gradient",
     "color": {
-      "light": "#C7CA4C",
-      "dark": "#1B224A"
+      "light": "#F7F4FC",
+      "dark": "#060918"
     }
   },
   "appearance": {
@@ -62,7 +73,7 @@
       "discord": "https://discord.gg/kelestia",
       "website": "https://kelestia.party",
       "instagram": "https://instagram.com/kelestia.party",
-      "bluesky": "https://bsky.app/profile/kelestia"
+      "bluesky": "https://bsky.app/profile/kelestia.bsky.social"
     }
   },
   "interaction": {
