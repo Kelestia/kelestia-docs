@@ -38,5 +38,40 @@
   "appearance": {
     "default": "system"
   },
-  "version": 2
+  "version": 2,
+  "navbar": {
+    "links": [
+      {
+        "href": "https://kelestia.party",
+        "label": "Home"
+      },
+      {
+        "href": "https://blog.kelestia.party",
+        "label": "Blog"
+      }
+    ],
+    "primary": {
+      "type": "discord",
+      "href": "https://discord.gg/kelestia"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/kelestia",
+      "x": "https://x.com/kelestia_party",
+      "discord": "https://discord.gg/kelestia",
+      "website": "https://kelestia.party",
+      "instagram": "https://instagram.com/kelestia.party",
+      "bluesky": "https://bsky.app/profile/kelestia"
+    }
+  },
+  "interaction": {
+    "drilldown": true
+  },
+  "seo": {
+    "organization": {
+      "name": "Kelestia",
+      "url": "https://kelestia.party"
+    }
+  }
 }
